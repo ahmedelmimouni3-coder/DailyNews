@@ -1,5 +1,5 @@
 {
   "version": "1.0.0",
-  "what is new": "Daily News 1.0.0\nFirst release.\n- General news, AI, and football tabs\n- Full articles in the reader\n- Menu bar, settings, and user guide\n- Automatic update check",
-  "download": ""
+  "what is new": "Daily News 1.1.0 I added a search field for all tabs, added new languages, added news copying, and added saving news to a text file.",
+  "download": "https://github.com/ahmedelmimouni3-coder/DailyNews/releases/download/1.1.0/DailyNews1.1.0.exe"
 }
